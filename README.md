@@ -1,21 +1,21 @@
 # Color-to-Hex Designer Macro Pad
 
-## 1. My Project
+## 1. Project Desription
 The **Color-to-Hex Designer Macro Pad** is a USB HID input device built with a **Raspberry Pi Pico**, a **TCS3200 color sensor module**, and a **TTP224 4-channel capacitive touch sensor module**. Holding a colored surface or object near the color sensor and tapping the capacitive touch pads lets you scan, lock, and type `#HEX` or `rgb(...)` color strings directly into any active application on your computer.
 
-## 2. What Is This Useful For
+## 2. Project Purpose
 * **Design and UI/UX workflows:** Capture colors from physical materials, packaging, or samples and type `#HEX` or `rgb(...)` values directly into design or styling tools.
 * **Macro input and prototyping:** Provides four capacitive touch pads alongside USB keyboard emulation using CircuitPython.
 * **Embedded hardware learning:** Demonstrates frequency-to-color sensing, capacitive touch sensing, and USB Human Interface Device (HID) output on a microcontroller.
 
-## 3. What I Did There
+## 3. Project components
 * Wired the Raspberry Pi Pico to the TCS3200 color sensor (`GP2`–`GP6`) and TTP224 capacitive touch module (`GP10`–`GP13`) on the 3.3V logic rail.
 * Tied the TCS3200 `OE` (Output Enable) pin to `GND` so the frequency output stays active while the onboard white LEDs remain powered from `3V3(OUT)`.
 * Mapped the four TTP224 touch pads in CircuitPython to scan and lock colors, type `#HEX`, type `rgb(r, g, b)`, and toggle status/print the locked color.
 * Updated `read_channel()` to index captured `PulseIn` durations (`pulse_in[i]`) and configured `RED_MIN`/`RED_MAX`, `GREEN_MIN`/`GREEN_MAX`, and `BLUE_MIN`/`BLUE_MAX` calibration thresholds.
 
 ## 4. Circuit Diagram
-Add your wiring image in the repository (for example, `images/circuit.png`) and reference it here:
+Refernce circuit Diagram given bellow:
 
 ![Circuit Diagram](images/circuit.png)
 
