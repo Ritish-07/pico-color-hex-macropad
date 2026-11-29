@@ -17,7 +17,7 @@ The **Color-to-Hex Designer Macro Pad** is a USB HID input device built with a *
 ## 4. Circuit Diagram
 Refernce circuit Diagram given bellow:
 
-![Circuit Diagram](images/circuit.png)
+![Circuit Diagram](image/Circuit-Diagram.png)
 
 ### Pin Connections
 
